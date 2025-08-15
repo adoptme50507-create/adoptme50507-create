@@ -25,7 +25,7 @@
   <a href="https://www.tiktok.com/@jepherson_rd" target="_blank">
     <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
   </a>
-  <a href="https://www.instagram.com/a_dielen/" target="_blank">
+  <a href="https://www.instagram.com//k_arom2/" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
   <a href="https://www.youtube.com/@jephersonRD" target="_blank">
